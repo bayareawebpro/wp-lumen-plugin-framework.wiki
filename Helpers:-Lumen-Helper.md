@@ -23,4 +23,6 @@ The LumenHelper class will be instantiated with access to your plugin container 
 
     `$this->auth = $this->helper->auth();`
 
+    `$this->wpHelper = $this->helper->wpHelper();`
+
 `}`

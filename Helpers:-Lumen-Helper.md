@@ -6,3 +6,5 @@ Instead of using Facades you resolve your plugin's container using the helper cl
 **Example:**
 
 `$helper = \App\Helpers\LumenHelpers::plugin('MyNamespace');`
+
+`$helper->cache()->get('myData');`

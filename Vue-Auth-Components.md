@@ -1,5 +1,5 @@
 ES6 Code Style - Single File Auth Vue Components can be found in `resources/assets/src`
-Laravel Mix is included to compile your assets.
+Laravel Mix is included to compile your assets.  Feel free to customize these to your needs and recompile using `npm run production`
 
 Add this snippet to any page to test the enqueued vue components via shortcodes.
 

@@ -3,7 +3,7 @@ The LumenHelper class is where all the normal Laravel helpers can be found.
 WP Lumen Framework can instantiate multiple plugins at once, so Facades are disabled by default.
 Instead, you can resolve your plugin's container using the helper class instead.
 
-The LumenHelper class will be instantiated with access to your plugin container when you import the class into any controller.  See example controllers for composition.
+The LumenHelper class will be instantiated with access to your plugin container when you import the class into any controller.  See the included example controllers for composition.
 
 **Example:**
 

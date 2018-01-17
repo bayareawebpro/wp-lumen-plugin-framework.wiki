@@ -15,9 +15,10 @@ The LumenHelper class will be instantiated with access to your plugin container 
 
 **Controller Import Example**
 
-`public function __construct(LumenHelper $helper, WpPost $post){`
-    `$this->post = $post;`
-    `$this->helper = $helper;`
+`public function __construct(LumenHelper $helper){`
+
     `$this->request = $this->helper->request();`
+
     `$this->auth = $this->helper->auth();`
+
 `}`

@@ -1,1 +1,1 @@
--coming soon
+Enable The Debugbar Service Provider by setting `APP_DEBUG=true` in your .env file.

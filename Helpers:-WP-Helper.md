@@ -1,4 +1,6 @@
-The WpHelper class is where shortcuts for Wordpress helper functions can be found.  Use the "WordpressServiceProvider" to configure your Wordpress integrations.  See the included examples for How-To.
+The WpHelper class is where shortcuts for Wordpress helper functions can be found.  See the included examples in the "WordpressServiceProvider" for more examples.   You can add functionality by adding your configurations to the "WordpressServiceProvider" or adding more service providers for each type of registration you'd like. 
+
+**Remember to add your additional "ServiceProviders" to bootstrap/app.php.
 
 **Example:**
 

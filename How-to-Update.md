@@ -11,5 +11,4 @@ Notable Changes that Differ from the Lumen base installation:
 * **app/Providers/DebugbarServiceProvider** provided for basic usage (see DebugBarProvider). 
 * **app/Traits/WpPageEnabled** provided for wordpress header meta title override. 
 
-
 Updates will only add new methods as well as tweaks to these files.

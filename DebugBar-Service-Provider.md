@@ -1,1 +1,1 @@
-Enable The Debugbar Service Provider by setting `APP_DEBUG=true` in your .env file.
+Enable The Debugbar Service Provider by setting `APP_DEBUG=true` in your .env file.  A data collector for WP Queries can be enabled be adding define('SAVEQUERIES') to your wp-config.php file.

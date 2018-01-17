@@ -7,8 +7,8 @@ Instead of using Facades you resolve your plugin's container using the helper cl
 
 **Example:**
 
-$helper = \App\Helpers\LumenHelpers::plugin('MyNamespace');
-$helper->request()->user();
+`$helper = \App\Helpers\LumenHelpers::plugin('MyNamespace');`
+`$helper->request()->user();`
 
-$helper = \App\Helpers\LumenHelpers::plugin('MyOtherPluginNamespace');
-$helper->view('other_plugin_template');
+`$helper = \App\Helpers\LumenHelpers::plugin('MyOtherPluginNamespace');`
+`$helper->view('other_plugin_template');`

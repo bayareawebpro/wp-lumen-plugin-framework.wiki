@@ -5,7 +5,7 @@ Instead, you can resolve your plugin's container using the helper class instead.
 
 **Example:**
 
-`$helper = \App\Helpers\LumenHelpers::plugin('MyNamespace');`
+`$helper = \App\Helpers\LumenHelper::plugin('MyNamespace');`
 
 `$helper->cache()->get('myData');`
 

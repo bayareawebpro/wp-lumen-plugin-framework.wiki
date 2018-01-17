@@ -1,1 +1,1 @@
-Welcome to the wp-lumen-plugin-framework wiki!
+![](https://github.com/bayareawebpro/wp-lumen-plugin-framework/blob/master/resources/assets/screenshots/preview.png)

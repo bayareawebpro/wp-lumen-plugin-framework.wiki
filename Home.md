@@ -1,1 +1,1 @@
-![](https://github.com/bayareawebpro/wp-lumen-plugin-framework/blob/master/resources/assets/screenshots/preview.png)
+![](https://cdn.rawgit.com/bayareawebpro/wp-lumen-plugin-framework/60a708a9/resources/assets/screenshots/preview.png)

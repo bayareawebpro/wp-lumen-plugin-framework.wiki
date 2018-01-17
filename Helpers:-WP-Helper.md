@@ -11,6 +11,10 @@ The WpHelper class is where shortcuts for Wordpress helper functions can be foun
 `}`
 
 
-`$this->wpHelper->addPluginLinks(array('<a target="_blank" href="http://bayareawebpro.com">Developer</a>'));`
+`$this->wpHelper->addPluginLinks(array(`
+
+`'<a target="_blank" href="http://bayareawebpro.com">Developer</a>'`
+
+`));`
 
 `$this->wpHelper->addWidget(\App\Widgets\ExampleFrontEndWidget::class);`

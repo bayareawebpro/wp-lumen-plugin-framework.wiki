@@ -17,6 +17,8 @@ The LumenHelper class will be instantiated with access to your plugin container 
 
 `public function __construct(LumenHelper $helper){`
 
+    `$this->helper = $helper;`
+
     `$this->request = $this->helper->request();`
 
     `$this->auth = $this->helper->auth();`

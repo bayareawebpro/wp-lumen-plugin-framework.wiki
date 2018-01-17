@@ -5,7 +5,7 @@ Instead, you can resolve your plugin's container using the helper class instead.
 
 The LumenHelper class will be instantiated with access to your plugin container when you import the class into any controller.  See the included example controllers for composition.
 
-**Example:**
+**Non Controller / Inline Example:**
 
 `$helper = \App\Helpers\LumenHelper::plugin('MyNamespace');`
 

@@ -9,6 +9,7 @@ Notable Changes that Differ from the Lumen base installation:
 * **app/Providers/AppServiceProvider** customized for wordpress and adds support for helpers. 
 * **app/Providers/AuthServiceProvider** customized for wordpress user model auth. 
 * **app/Providers/DebugbarServiceProvider** provided for basic usage (see DebugBarProvider). 
+* **app/Traits/WpPageEnabled** provided for wordpress header meta titles. 
 
 
 Updates will only add new methods as well as tweaks to these files.

@@ -1,4 +1,4 @@
-The WpHelper class is where shortcuts for Wordpress helper functions can be found. 
+The WpHelper class is where shortcuts for Wordpress helper functions can be found.  Use the "WordpressServiceProvider" to configure your Wordpress integrations.
 
 **Example:**
 

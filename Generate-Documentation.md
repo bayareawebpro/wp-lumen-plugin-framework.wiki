@@ -1,4 +1,4 @@
-https://github.com/FriendsOfPHP/Sami
+Install SAMI: https://github.com/FriendsOfPHP/Sami
 
-Simply run the update command for SAMI:
+Then, simply run the update command for SAMI:
 ``php ~/sami.phar update sami.config.php``

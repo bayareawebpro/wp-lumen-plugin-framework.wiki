@@ -1,1 +1,1 @@
-Enable The Debugbar Service Provider by setting `putenv('APP_DEBUG=true');` in the primary plugin file (wp-lumen-framework.php).
+Enable The Debugbar Service Provider by setting `putenv('APP_DEBUG=true');` in the primary plugin file (wp-lumen-framework.php).  You can enable the WP Query Data Collector by adding ``define(SAVEQUERIES, true) in your "wp-config.php" file.

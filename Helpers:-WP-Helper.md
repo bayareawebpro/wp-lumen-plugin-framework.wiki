@@ -1,4 +1,4 @@
-The WpHelper class is where shortcuts for Wordpress helper functions can be found.  See the included definitions in the "WordpressServiceProvider" for more examples.   You can hook into the Wordpress UI and methods by adding  configurations or more service providers for each type of registration you'd like. 
+The WpHelper class is where shortcuts for Wordpress helper functions can be found.  See the included definitions in the "WordpressServiceProvider" for more examples.   You can hook into the Wordpress UI and hooks and filters by adding configurations or more service providers for each type of registration you'd like. 
 
 **Remember to add your additional "ServiceProviders" to bootstrap/app.php.
 

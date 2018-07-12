@@ -2,7 +2,7 @@ The WpHelper class is where shortcuts for Wordpress helper functions can be foun
 
 **Remember to add your additional "ServiceProviders" to bootstrap/app.php.
 
-**Example:**
+**Examples:**
 
 ```
 $wpHelper->addPluginLinks(array(

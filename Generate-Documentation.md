@@ -1,0 +1,1 @@
+``php ~/sami.phar update sami.config.php``

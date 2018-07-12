@@ -12,14 +12,10 @@ WP Lumen Framework can instantiate multiple plugins at once, so Facades are disa
 
 **Controller Import Example**
 
-`public function __construct(LumenHelper $helper){`
+```public function __construct(LumenHelper $helper){
+    $this->helper = $helper;
+    $this->request = $this->helper->request();
+    $this->auth = $this->helper->auth();
+    $this->wpHelper = $this->helper->wpHelper();
 
-    `$this->helper = $helper;`
-
-    `$this->request = $this->helper->request();`
-
-    `$this->auth = $this->helper->auth();`
-
-    `$this->wpHelper = $this->helper->wpHelper();`
-
-`}`
+}```

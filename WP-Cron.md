@@ -17,11 +17,10 @@ class Cron {
      * FollowUp Constructor
      * @param $helper LumenHelper
      */
-	public function __construct(
-	    LumenHelper $helper,
-        FollowUp $followUp
-    ) {
-		$this->helper = $helper;
+      public function __construct(
+	    LumenHelper $helper
+      ){
+	$this->helper = $helper;
       }
 
     /**

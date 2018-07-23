@@ -113,7 +113,7 @@ class DatabaseController extends Controller{
 
             //Flush Table
             if(in_array($action, array('flush'))){
-                $this->database->table($table, $this->tables->$table)->delete();
+                $this->database->table($table)->delete();
             }
 
             //Redirect

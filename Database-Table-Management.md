@@ -1,5 +1,7 @@
 You can easily manage tables from controllers.
 
+The seeder in this example simply returns an array of arrays (database entries)
+
 ```
 <?php namespace App\Http\Controllers\Admin;
 use App\Helpers\LumenHelper;

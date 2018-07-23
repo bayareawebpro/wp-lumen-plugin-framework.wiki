@@ -106,7 +106,8 @@ $timeout = ini_get('max_execution_time') - 1;
 $runtime = microtime(true);
 
 do {
-//Do Something in Loop Safely
-//Be sure to use Database Transactions & Chunking when Importing Data.
+
+//Do Something in Loop Safely: Use Database Transactions & Chunking when Importing Data.
+
 } while ((microtime(true) - $runtime) < $timeout);
 ```

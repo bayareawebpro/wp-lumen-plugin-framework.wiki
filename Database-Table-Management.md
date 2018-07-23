@@ -101,7 +101,7 @@ class DatabaseController extends Controller{
                 $entries = collect($this->files->getRequire($path));
 
                 //Break the array into chunks.
-                $chunks = $entries->chunk(100)->toArray();
+                $chunks = $entries->chunk($this->tables->$table->chunk)->toArray();
 
                 //Insert the chunks into the database.
                 $this->database->transaction(function() use ($chunks, $model){

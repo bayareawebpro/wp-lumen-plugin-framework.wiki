@@ -100,7 +100,7 @@ $wpHelper->addAction(\App\Cron::HOOK, function(){
 
 ### Use Loops Safely
 ```
-//Set Timeout to Max Execution Time minus 2 Seconds.
+//Set Timeout to Max Execution Time minus 2 Seconds (estimated time of a single task).
 $timeout = ini_get('max_execution_time') - 2;
 $runtime = microtime(true);
 do {

@@ -1,7 +1,7 @@
 Integrating your plugin with WpCron is pretty straight forward:
 
 
-## Add Cron Class
+## Add Cron Class to App
 ```
 <?php namespace App;
 use App\Helpers\LumenHelper;
@@ -83,7 +83,7 @@ class Cron {
 }
 ```
 
-## Add Custom Cron Interval
+## Add Custom Cron Intervals to WpServiceProvider
 ```
 /** Custom Cron Schedule **/
 add_filter('cron_schedules', function($schedules) {
@@ -94,6 +94,10 @@ add_filter('cron_schedules', function($schedules) {
         )
     ));
 });
+```
+
+## Add the Cron Task Hook to WpServiceProvider
+```
 $wpHelper->addAction(\App\Cron::HOOK, function(){
     $cron = $this->app->make(\App\Cron::class);
     $cron->handle();

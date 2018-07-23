@@ -73,12 +73,6 @@ class Cron {
      */
     public function handle(){
         //Do your custom CRON Task.
-        //Set Timeout to Max Execution Time minus 2 Seconds.
-        $timeout = ini_get('max_execution_time') - 2;
-        $runtime = microtime(true);
-        do {
-           //something
-        } while ((microtime(true) - $runtime) < $timeout);
     }
 }
 ```

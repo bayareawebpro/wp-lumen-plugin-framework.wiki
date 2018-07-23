@@ -126,7 +126,7 @@ $next->isPast() ? 'Running Now...' : "Runs {$next->diffForHumans()} from now."
 Cron::status();
 ```
 
-### Install / UnInstall: (cannot use static)
+### Install / UnInstall: (cannot use as static, due to usage of helper)
 ```
 $this->cron->install();
 $this->cron->uninstall();

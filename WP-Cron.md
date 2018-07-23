@@ -12,7 +12,7 @@ class Cron {
     const INTERVAL = 'five_min';
 
     /**
-     * FollowUp Constructor
+     * Cron Constructor
      * @param $helper LumenHelper
      */
       public function __construct(

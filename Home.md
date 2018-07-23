@@ -6,12 +6,4 @@ A full instance of Lumen will run in a compact plugin, building and inserting co
 
 **Initially I wrote everything from scratch which allowed me to learn how Laravel instantiates an app and how to use service providers resolved from the container. This taught me a substantial amount of knowledge of how Laravel works on the inside. I recently re-wrote the concept using Lumen which has made the setup run faster.
 
-Includes:
-* WP Models
-* Example Controllers
-* Vue.js Auth Components & Shortcodes
-* WordpressServiceProvider
-* Debugbar Integration
-* Helpers
-
 Give it a try and feel free to contribute to project if you find it useful.

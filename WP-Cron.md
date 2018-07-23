@@ -7,7 +7,7 @@ Integrating your plugin with WpCron is pretty straight forward:
 use App\Helpers\LumenHelper;
 class Cron {
 
-    protected $helper, $followUp;
+    protected $helper;
 
     /** @const HOOK (action hook slug) */
     const HOOK = 'my_plugin_cron';

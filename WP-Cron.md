@@ -121,7 +121,7 @@ $next = Cron::runsNextAt();
 $next->isPast() ? 'Running Now...' : "Runs {$next->diffForHumans()} from now."
 ```
 
-### Installation Status:
+### Installation Status: (bool)
 ```
 Cron::status();
 ```

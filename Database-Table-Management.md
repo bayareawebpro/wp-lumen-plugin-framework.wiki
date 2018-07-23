@@ -1,4 +1,4 @@
-You can easily manage tables from controllers instead of using artisan for final deployment.
+You can easily manage tables from controllers instead of using artisan if needed.
 The seeder in this example simply returns an array of arrays (database entries)
 
 ```

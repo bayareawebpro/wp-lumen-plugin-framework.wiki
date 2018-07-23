@@ -28,6 +28,7 @@ class Cron {
     public static function runsNextAt(){
         return \Carbon\Carbon::createFromTimestamp(wp_next_scheduled( self::HOOK));
     }
+
     /**
      * Installation Status
      * @return bool

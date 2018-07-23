@@ -70,7 +70,8 @@ class Cron {
      * @throws \Throwable
      */
     public function handle(){
-        //Do your custom CRON Task.
+        //Do your custom CRON Task, or call the artisan scheduled tasks.
+        \Artisan::call('schedule:run);
         $this->helper->logger()->info('Cron Task Completed Successfully!');
     }
 }

@@ -129,8 +129,7 @@ Cron::status();
 
 ### Install / UnInstall in WpServiceProvider
 ```
-if(!\App\Cron::status()){
 $cron = $this->app->make(\App\Cron::class);
-$cron->install(); or //$cron->uninstall();
-}
+$cron->install();
+$cron->uninstall();
 ```

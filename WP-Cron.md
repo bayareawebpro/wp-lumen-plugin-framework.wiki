@@ -127,7 +127,7 @@ $next->isPast() ? 'Running Now...' : "Runs {$next->diffForHumans()} from now."
 Cron::status();
 ```
 
-### Install / UnInstall: (cannot use as static, due to usage of helper)
+### Install / UnInstall in WpServiceProvider
 ```
 $cron = $this->app->make(\App\Cron::class);
 $cron->install();

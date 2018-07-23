@@ -129,6 +129,7 @@ Cron::status();
 
 ### Install / UnInstall: (cannot use as static, due to usage of helper)
 ```
-$this->cron->install();
-$this->cron->uninstall();
+$cron = $this->app->make(\App\Cron::class);
+$cron->install();
+$cron->uninstall();
 ```

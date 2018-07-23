@@ -33,7 +33,7 @@ class Cron {
      * Installation Status
      * @return bool
      */
-    public function status(){
+    public static function status(){
         return (bool) count(array_filter(_get_cron_array(), function($item){
             return array_has($item,self::HOOK);
         }));
@@ -112,4 +112,22 @@ do {
 //Use Database Transactions & Chunking or you'll be sorry!
 
 } while ((microtime(true) - $runtime) < $timeout);
+```
+
+
+### Runs Next (Carbon Instance)
+```
+$next = Cron::runsNextAt();
+$next->isPast() ? 'Running Now...' : "Runs {$next->diffForHumans()} from now."
+```
+
+### Installation Status: (in controller)
+```
+$this->cron->status();
+```
+
+### Install / UnInstall: (in controller)
+```
+$this->cron->install();
+$this->cron->uninstall();
 ```

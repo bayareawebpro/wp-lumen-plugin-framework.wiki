@@ -145,8 +145,6 @@ class DatabaseController extends Controller{
 @extends('admin.layout')
 @section('content')
     <p>This utility provides the ability to reset the custom database tables used by this plugin.</p>
-
-    <p><strong>STOP:</strong> Do not use these utilities in production!</p>
     <table class="wp-list-table widefat striped">
         <thead>
         <tr>

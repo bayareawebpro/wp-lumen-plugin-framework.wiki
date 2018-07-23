@@ -89,7 +89,7 @@ add_filter('cron_schedules', function($schedules) {
 });
 ```
 
-## Add the Cron Task Hook to WpServiceProvider
+## Add the Cron Task Action Hook to WpServiceProvider
 ```
 $wpHelper->addAction(\App\Cron::HOOK, function(){
     $cron = $this->app->make(\App\Cron::class);

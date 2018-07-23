@@ -71,7 +71,8 @@ class Cron {
      */
     public function handle(){
         //Do your custom CRON Task, or call the artisan scheduled tasks.
-        \Artisan::call('schedule:run');
+        
+        $this->helper->app('Illuminate\Contracts\Console\Kernel')->call('schedule:run');
         $this->helper->logger()->info('Cron Task Completed Successfully!');
     }
 }

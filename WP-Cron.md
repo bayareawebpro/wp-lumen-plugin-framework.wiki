@@ -8,8 +8,6 @@ use App\Helpers\LumenHelper;
 class Cron {
 
     protected $helper;
-
-    /** @const HOOK (action hook slug) */
     const HOOK = 'my_plugin_cron';
     const INTERVAL = 'five_min';
 

@@ -117,8 +117,7 @@ class DatabaseController extends Controller{
                 $this->database->table($table, $this->tables->$table)->delete();
             }
 
-            //Set Admin Notice
-            $this->alert("Success! {$table} has been updated successfully.");
+            //Redirect
             $this->redirect(admin_url("admin.php?page={$this->panel->menu_slug}"));
 		}
 

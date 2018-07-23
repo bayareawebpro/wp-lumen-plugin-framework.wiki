@@ -1,0 +1,101 @@
+Integrating your plugin with WpCron is pretty straight forward:
+
+
+## Add Cron Class
+```
+<?php namespace App;
+use App\Helpers\LumenHelper;
+class Cron {
+
+    protected $helper, $followUp;
+
+    /** @const HOOK (action hook slug) */
+    const HOOK = 'my_plugin_cron';
+    const INTERVAL = 'five_min';
+
+    /**
+     * FollowUp Constructor
+     * @param $helper LumenHelper
+     */
+	public function __construct(
+	    LumenHelper $helper,
+        FollowUp $followUp
+    ) {
+		$this->helper = $helper;
+      }
+
+    /**
+     * Task Runs Next At
+     * @return \Carbon\Carbon
+     */
+	public static function runsNextAt(){
+        return \Carbon\Carbon::createFromTimestamp(wp_next_scheduled( self::HOOK));
+    }
+    /**
+     * Installation Status
+     * @return bool
+     */
+    public function status(){
+        return (bool) count(array_filter(_get_cron_array(), function($item){
+            return array_has($item,self::HOOK);
+        }));
+    }
+
+    /**
+     * Install
+     * @return bool
+     */
+    public function install(){
+        //Add the scheduled event, if it has not been added.
+        if(!wp_next_scheduled( self::HOOK)) {
+            //Add the scheduled event.
+            wp_schedule_event(\Carbon\Carbon::now()->timestamp, self::INTERVAL, self::HOOK);
+
+            //Log the result.
+            $this->helper->logger()->info('Cron Task Installed!');
+            return true;
+        }
+        return false;
+    }
+
+    /**
+     * UnInstall
+     * @return void
+     */
+    public function uninstall(){
+        wp_unschedule_hook(self::HOOK);
+        $this->helper->logger()->info('Cron Task UnInstalled!');
+    }
+
+    /**
+     * Handle the Scheduled Event
+     * @throws \Throwable
+     */
+    public function handle(){
+        //Do your custom CRON Task.
+        //Set Timeout to Max Execution Time minus 2 Seconds.
+        $timeout = ini_get('max_execution_time') - 2;
+        $runtime = microtime(true);
+        do {
+           //something
+        } while ((microtime(true) - $runtime) < $timeout);
+    }
+}
+```
+
+## Add Custom Cron Interval
+```
+/** Custom Cron Schedule **/
+add_filter('cron_schedules', function($schedules) {
+    return array_merge($schedules, array(
+        'five_min' => array(
+            'interval' => 5 * 60,
+            'display'  => esc_html__( 'Every Five Minutes' ),
+        )
+    ));
+});
+$wpHelper->addAction(\App\Cron::HOOK, function(){
+    $cron = $this->app->make(\App\Cron::class);
+    $cron->handle();
+});
+```

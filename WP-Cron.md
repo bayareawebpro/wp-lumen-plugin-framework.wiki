@@ -27,7 +27,7 @@ class Cron {
      * Task Runs Next At
      * @return \Carbon\Carbon
      */
-	public static function runsNextAt(){
+    public static function runsNextAt(){
         return \Carbon\Carbon::createFromTimestamp(wp_next_scheduled( self::HOOK));
     }
     /**

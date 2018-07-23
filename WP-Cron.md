@@ -71,7 +71,7 @@ class Cron {
      */
     public function handle(){
         //Do your custom CRON Task.
-        $this->helper->logger()->info('Cron Task Ran Successfully!');
+        $this->helper->logger()->info('Cron Task Completed Successfully!');
     }
 }
 ```

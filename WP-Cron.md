@@ -121,12 +121,12 @@ $next = Cron::runsNextAt();
 $next->isPast() ? 'Running Now...' : "Runs {$next->diffForHumans()} from now."
 ```
 
-### Installation Status: (in controller)
+### Installation Status:
 ```
-$this->cron->status();
+Cron::status();
 ```
 
-### Install / UnInstall: (in controller)
+### Install / UnInstall: (cannot use static)
 ```
 $this->cron->install();
 $this->cron->uninstall();

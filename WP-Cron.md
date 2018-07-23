@@ -107,7 +107,7 @@ $runtime = microtime(true);
 
 do {
 
-//Do Something in Loop Safely: Use Database Transactions & Chunking when Importing Data.
+//Do Something in Loop Safely: Use Database Transactions & Chunking when Importing.
 
 } while ((microtime(true) - $runtime) < $timeout);
 ```

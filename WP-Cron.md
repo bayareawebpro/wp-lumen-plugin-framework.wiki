@@ -97,3 +97,13 @@ $wpHelper->addAction(\App\Cron::HOOK, function(){
     $cron->handle();
 });
 ```
+
+Use Loops Safely
+```
+//Set Timeout to Max Execution Time minus 2 Seconds.
+$timeout = ini_get('max_execution_time') - 2;
+$runtime = microtime(true);
+do {
+//Do Something in A Loop Safely
+} while ((microtime(true) - $runtime) < $timeout);
+```

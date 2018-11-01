@@ -13,7 +13,7 @@ class DatabaseController extends Controller{
      * @var $schema \Illuminate\Database\Schema\Builder
      * @var $files \Illuminate\Filesystem\Filesystem
      */
-	protected $helper, $panel_attributes, $request, $database, $files, $tables, $schema, $wp;
+	protected $helper, $request, $database, $files, $tables, $schema, $wp;
 
 	/**
 	 * Create a new controller instance.
@@ -23,8 +23,7 @@ class DatabaseController extends Controller{
 	 */
 	public function __construct(
 	    LumenHelper $helper,
-	    WpHelper $wp,
-            $panel_attributes
+	    WpHelper $wp
         ){
         $this->wp = $wp;
 	$this->helper  = $helper;
@@ -32,7 +31,6 @@ class DatabaseController extends Controller{
         $this->database = $this->helper->make('db');
         $this->files = $this->helper->make('files');
         $this->schema = $this->database->getSchemaBuilder();
-        $this->panel = $panel_attributes;
 	$this->data();
 	$this->template();
 	}
@@ -133,7 +131,6 @@ class DatabaseController extends Controller{
      */
 	public function template(){
         echo $this->helper->view('admin.database', array(
-		    'panel' => $this->panel,
 		    'tables' => (array) $this->tables,
         ));
 	}

@@ -5,7 +5,7 @@ This example is from my personal working copy. I was using injection to pass the
 
 $this->app
 ->when($closure)
-->needs('$panel_attributes')
+->needs('$panel')
 ->give(compact(func_get_args()));
 
 https://github.com/bayareawebpro/wp-lumen-plugin-framework/blob/master/app/Helpers/WpHelper.php#L182

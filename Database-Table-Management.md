@@ -2,11 +2,12 @@ You can easily manage tables from controllers instead of using artisan if needed
 The seeder in this example simply returns an array of arrays (database entries).
 
 This example is from my personal working copy. I was using injection to pass the panel attributes from the WpHelper class. You can add a line to the addPanel methods to allows these attributes to be injected into your controllers:
-
+```
 $this->app
 ->when($closure)
 ->needs('$panel')
 ->give(compact(func_get_args()));
+```
 
 https://github.com/bayareawebpro/wp-lumen-plugin-framework/blob/master/app/Helpers/WpHelper.php#L182
 

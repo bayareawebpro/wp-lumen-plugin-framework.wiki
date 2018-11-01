@@ -23,7 +23,7 @@ class DatabaseController extends Controller{
      * @var $schema \Illuminate\Database\Schema\Builder
      * @var $files \Illuminate\Filesystem\Filesystem
      */
-	protected $helper, $request, $panel_attributes, $database, $files, $tables, $schema, $wp;
+	protected $helper, $request, $panel, $database, $files, $tables, $schema, $wp;
 
 	/**
 	 * Create a new controller instance.
@@ -34,7 +34,7 @@ class DatabaseController extends Controller{
 	public function __construct(
 	    LumenHelper $helper,
 	    WpHelper $wp,
-	    $panel_attributes, 
+	    $panel, 
         ){
         $this->panel = $panel;
         $this->wp = $wp;
